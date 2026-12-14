@@ -1,13 +1,19 @@
-# Architecture
+Architecture
+Simulation Loop
+Demand ↓ Cache Lookup ↓ Hit / Miss ↓ Metrics Update ↓ Cache State Update
 
-StreamSim is organized into focused Rust modules:
+Initial versions use a reactive LRU cache.
 
-- **Simulation** coordinates time steps and connects the other components.
-- **Demand** represents requests for streaming assets.
-- **CDN** models delivery and cache behavior.
-- **Planner** determines how assets are distributed across the CDN.
-- **Metrics** records outcomes such as cache hits and delivery load.
+Future versions will add:
 
-The `data/` directory contains JSON inputs for assets, demand, and regions.
-The initial scaffold keeps these components independent so they can be
-implemented and tested incrementally.
+Demand Forecast ↓ Transfer Planner ↓ Prefetch Decisions ↓ Improved Cache Performance
+
+Determinism
+The simulator must be deterministic.
+
+Any simulation run should be reproducible from:
+
+random seed
+scenario data
+simulation configuration
+Identical inputs should always generate identical outputs.
