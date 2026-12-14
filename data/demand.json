@@ -1,0 +1,7 @@
+[
+  {
+    "region_id": "us-east",
+    "asset_id": "sample-video",
+    "requests_per_hour": 240
+  }
+]
