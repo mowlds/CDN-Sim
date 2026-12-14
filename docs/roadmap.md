@@ -1,8 +1,38 @@
-# Roadmap
+Development Roadmap
+Phase 1
+Deterministic simulation core.
 
-1. Define shared domain types for assets, requests, and regions.
-2. Load and validate the JSON inputs in `data/`.
-3. Implement demand generation and a time-stepped simulation loop.
-4. Model CDN cache behavior and asset placement.
-5. Add planning strategies and compare them using recorded metrics.
-6. Add focused tests and example scenarios for each component.
+regions
+assets
+demand
+cache lookups
+Phase 2
+LRU cache implementation.
+
+evictions
+hit tracking
+miss tracking
+Phase 3
+Metrics engine.
+
+hit ratio
+origin load
+transferred bytes
+Phase 4
+Demand forecasting.
+
+release calendars
+regional demand curves
+event-driven spikes
+Phase 5
+Transfer planning.
+
+cache preloading
+bandwidth budgeting
+planner evaluation
+Phase 6
+Visualisation.
+
+regional demand
+cache utilisation
+congestion heatmaps
