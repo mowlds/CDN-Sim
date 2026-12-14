@@ -1,6 +1,5 @@
 [
-  {
-    "id": "us-east",
-    "name": "US East"
-  }
+  { "id": 1, "name": "North America" },
+  { "id": 2, "name": "Europe" },
+  { "id": 3, "name": "Asia" }
 ]
