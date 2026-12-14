@@ -2,7 +2,7 @@
   {
     "hour": 1,
     "region": "Europe",
-    "asset": "Movie A",
+    "asset": "sample-video",
     "requests": 1000
   }
 ]

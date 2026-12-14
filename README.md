@@ -11,8 +11,11 @@ Build and run the project with Rust and Cargo installed:
 cargo run
 ```
 
-The initial modules and JSON files establish the project layout. Simulation
-behavior and input loading will be added incrementally.
+The Phase 1 engine loads `data/regions.json`, `data/assets.json`, and
+`data/demand.json`, validates demand references, then processes demand in
+hour order. It prints total requests and request counts grouped by region and
+asset. The engine is deterministic: identical input files produce identical
+results.
 
 ## Project layout
 
@@ -23,6 +26,9 @@ behavior and input loading will be added incrementally.
 - `src/metrics/`: simulation metrics
 - `data/`: sample assets, demand, and region configuration
 - `docs/`: architecture and development roadmap
+
+Cache lookup, forecasting, transfer planning, and visualisation are not part
+of Phase 1.
 
 Overview
 StreamSim is a deterministic simulation of a global video streaming platform and content delivery network (CDN).

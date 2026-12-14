@@ -2,10 +2,9 @@ Development Roadmap
 Phase 1
 Deterministic simulation core.
 
-regions
-assets
-demand
-cache lookups
+load regions, assets, and hourly demand from JSON
+validate demand references
+aggregate request counts by hour, region, and asset
 Phase 2
 LRU cache implementation.
 
